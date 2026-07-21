@@ -257,10 +257,66 @@
 
   footer { text-align: center; padding: 26px 0; color: var(--muted); font-size: 0.82rem; }
 
-  @media (max-width: 700px) {
-    .hero { padding: 64px 0 72px; }
-    .hero h1 { font-size: 1.9rem; }
+  /* TABLET */
+  @media (max-width: 900px) {
+    .container { padding: 0 20px; }
+    .nav-inner { padding: 14px 20px; }
+    .hero { padding: 56px 0 64px; }
     section { padding: 56px 0; }
+    .section-title { font-size: 1.6rem; }
+    .avatar { width: 120px; height: 120px; font-size: 2.2rem; }
+    .hero h1 { font-size: 2.1rem; }
+    .contact-wrap { padding: 34px 30px; }
+  }
+
+  /* PHONE AND SMALL TABLET (portrait) */
+  @media (max-width: 640px) {
+    .brand { order: 1; font-size: 1.05rem; }
+    .theme-switch { order: 2; }
+    nav.links {
+      order: 3; flex-basis: 100%; justify-content: center;
+      gap: 16px; margin-top: 6px;
+    }
+    .nav-inner { justify-content: center; }
+
+    .hero-inner { justify-content: center; text-align: center; }
+    .hero-text { text-align: center; }
+    .avatar { margin: 0 auto; }
+    .cert-row { justify-content: center; }
+    .hero .btn { margin-left: 6px; margin-right: 6px; }
+
+    section { padding: 44px 0; }
+    .section-title { font-size: 1.4rem; }
+    .section-sub { margin-bottom: 28px; }
+
+    .about-grid { gap: 22px; }
+    .card { padding: 20px; }
+
+    .tracks { gap: 16px; }
+    .track-card { min-width: 100%; }
+
+    .stats { gap: 12px; margin-bottom: 34px; }
+    .stat { min-width: calc(50% - 6px); padding: 18px; }
+
+    .module { padding: 18px; gap: 14px; }
+
+    .capstone { flex-direction: column; }
+    .future-card { flex-direction: column; }
+
+    .contact-wrap { flex-direction: column; text-align: center; padding: 30px 24px; }
+    .contact-wrap p { max-width: none; }
+    .contact-info { align-items: center; }
+  }
+
+  /* SMALL PHONE */
+  @media (max-width: 420px) {
+    .hero h1 { font-size: 1.6rem; }
+    .hero .role { font-size: 0.95rem; }
+    .avatar { width: 100px; height: 100px; font-size: 1.9rem; }
+    .btn { display: block; width: 100%; margin: 8px 0 0; text-align: center; }
+    .btn.outline { margin-top: 10px; }
+    .cert-pill { font-size: 0.72rem; }
+    .stat { min-width: 100%; }
   }
 </style>
 </head>

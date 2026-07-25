@@ -410,8 +410,9 @@ section.auth{ padding:64px 0 90px; }
 .signup-note{ text-align:center; font-size:0.88rem; color:var(--muted); }
 .signup-note a{ color:var(--gold-light); font-weight:700; }
 
+/* Abajo a la izquierda: la derecha la ocupa el boton de WhatsApp. */
 .badge-demo{
-  position:fixed; bottom:16px; right:16px;
+  position:fixed; bottom:16px; left:16px;
   background:var(--gold); color:var(--navy-dark);
   font-size:0.72rem; font-weight:800; padding:6px 14px; border-radius:var(--radius-pill);
   letter-spacing:0.3px; z-index:60; text-transform:uppercase;
@@ -420,6 +421,39 @@ section.auth{ padding:64px 0 90px; }
 
 .auth-wrap .cert-row{ justify-content:center; gap:8px; }
 .auth-wrap .cert-pill{ font-size:0.7rem; font-weight:700; padding:5px 13px; }
+
+/* =========================================================
+   BOTON DE WHATSAPP
+   Verde de marca a proposito: es lo que hace que se reconozca
+   de un vistazo. Es el unico elemento del sitio fuera de la
+   paleta marino y dorado, y por eso no compite con nada.
+   ========================================================= */
+.wa-float{
+  position:fixed; bottom:16px; right:16px; z-index:60;
+  display:inline-flex; align-items:center; gap:10px;
+  padding:12px 20px; border-radius:var(--radius-pill);
+  background:#25d366; color:#04301a; font-weight:700; font-size:0.9rem;
+  box-shadow:0 6px 22px rgba(37,211,102,0.34);
+  transition:transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+.wa-float:hover{
+  background:#2ee875; transform:translateY(-2px);
+  box-shadow:0 10px 28px rgba(37,211,102,0.46);
+}
+.wa-icon{ width:21px; height:21px; fill:currentColor; flex-shrink:0; }
+
+/* En pantallas estrechas se queda solo el icono: ocupa menos y
+   el logo de WhatsApp ya se reconoce sin texto. */
+@media (max-width:640px){
+  .wa-float{ padding:0; width:54px; height:54px; justify-content:center; gap:0; }
+  .wa-float .wa-text{ display:none; }
+  .wa-icon{ width:27px; height:27px; }
+}
+
+/* Enlace de WhatsApp dentro del bloque de contacto */
+.wa-inline{ display:inline-flex; align-items:center; gap:7px; color:#5cf09a; font-weight:600; }
+.wa-inline .wa-icon{ width:16px; height:16px; }
+.wa-inline:hover{ color:#8ff7bb; }
 
 /* =========================================================
    RESPONSIVE

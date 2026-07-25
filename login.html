@@ -1,20 +1,14 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Iniciar sesion | Academia FRANLANNA</title>
 <meta name="description" content="Area privada de alumnos de la Academia FRANLANNA. Maqueta de diseno, no funcional.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#08152b">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2308152b'/><text x='16' y='22' font-family='Arial,sans-serif' font-size='15' font-weight='bold' fill='%23e9c979' text-anchor='middle'>FC</text></svg>">
+<meta name="theme-color" content="#070f1e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23070f1e'/><text x='16' y='22' font-family='Arial,sans-serif' font-size='15' font-weight='bold' fill='%23e9c979' text-anchor='middle'>FC</text></svg>">
 <link rel="stylesheet" href="styles.css">
-<script>
-/* Aplica el tema guardado antes de pintar, para evitar el parpadeo inicial. */
-(function(){try{var t=localStorage.getItem('franlanna-theme');
-if(!t)t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
-document.documentElement.dataset.theme=t;}catch(e){}})();
-</script>
 </head>
 <body>
 <span class="badge-demo">Maqueta - No funcional</span>
@@ -30,10 +24,6 @@ document.documentElement.dataset.theme=t;}catch(e){}})();
 <a href="index.html#modulos">Diplomado</a>
 <a href="index.html#contacto">Contacto</a>
 </nav>
-<button type="button" class="theme-switch" id="themeToggle" aria-pressed="false" aria-label="Cambiar a modo oscuro">
-<svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"></circle><line x1="12" y1="1.5" x2="12" y2="4"></line><line x1="12" y1="20" x2="12" y2="22.5"></line><line x1="1.5" y1="12" x2="4" y2="12"></line><line x1="20" y1="12" x2="22.5" y2="12"></line><line x1="4.5" y1="4.5" x2="6.2" y2="6.2"></line><line x1="17.8" y1="17.8" x2="19.5" y2="19.5"></line><line x1="4.5" y1="19.5" x2="6.2" y2="17.8"></line><line x1="17.8" y1="6.2" x2="19.5" y2="4.5"></line></svg>
-<svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg>
-</button>
 </div>
 </header>
 
@@ -105,8 +95,12 @@ Facebook
 2026 Francisco David Carrascal Diaz - Academia FRANLANNA
 </footer>
 
+<a class="wa-float" href="https://wa.me/50762407777?text=Hola%20Francisco%2C%20vengo%20desde%20la%20web%20y%20quiero%20informacion%20sobre%20los%20programas%20de%20la%20Academia%20FRANLANNA." target="_blank" rel="noopener"
+   aria-label="Escribir por WhatsApp al +507 6240-7777">
+<svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.465 3.488"/></svg>
+<span class="wa-text">WhatsApp</span>
+</a>
 </div>
-<script src="theme.js" defer></script>
 <script src="login.js" defer></script>
 </body>
 </html>

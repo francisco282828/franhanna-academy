@@ -1,20 +1,14 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Iniciar sesion | Academia FRANLANNA</title>
 <meta name="description" content="Area privada de alumnos de la Academia FRANLANNA. Maqueta de diseno, no funcional.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#08152b">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2308152b'/><text x='16' y='22' font-family='Arial,sans-serif' font-size='15' font-weight='bold' fill='%23e9c979' text-anchor='middle'>FC</text></svg>">
+<meta name="theme-color" content="#070f1e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23070f1e'/><text x='16' y='22' font-family='Arial,sans-serif' font-size='15' font-weight='bold' fill='%23e9c979' text-anchor='middle'>FC</text></svg>">
 <link rel="stylesheet" href="styles.css">
-<script>
-/* Aplica el tema guardado antes de pintar, para evitar el parpadeo inicial. */
-(function(){try{var t=localStorage.getItem('franlanna-theme');
-if(!t)t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
-document.documentElement.dataset.theme=t;}catch(e){}})();
-</script>
 </head>
 <body>
 <span class="badge-demo">Maqueta - No funcional</span>
@@ -30,10 +24,6 @@ document.documentElement.dataset.theme=t;}catch(e){}})();
 <a href="index.html#modulos">Diplomado</a>
 <a href="index.html#contacto">Contacto</a>
 </nav>
-<button type="button" class="theme-switch" id="themeToggle" aria-pressed="false" aria-label="Cambiar a modo oscuro">
-<svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"></circle><line x1="12" y1="1.5" x2="12" y2="4"></line><line x1="12" y1="20" x2="12" y2="22.5"></line><line x1="1.5" y1="12" x2="4" y2="12"></line><line x1="20" y1="12" x2="22.5" y2="12"></line><line x1="4.5" y1="4.5" x2="6.2" y2="6.2"></line><line x1="17.8" y1="17.8" x2="19.5" y2="19.5"></line><line x1="4.5" y1="19.5" x2="6.2" y2="17.8"></line><line x1="17.8" y1="6.2" x2="19.5" y2="4.5"></line></svg>
-<svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg>
-</button>
 </div>
 </header>
 
@@ -106,7 +96,6 @@ Facebook
 </footer>
 
 </div>
-<script src="theme.js" defer></script>
 <script src="login.js" defer></script>
 </body>
 </html>
